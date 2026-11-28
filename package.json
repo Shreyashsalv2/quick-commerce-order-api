@@ -1,0 +1,27 @@
+{
+  "name": "quick-commerce-order-api",
+  "version": "1.0.0",
+  "description": "Node.js + MongoDB REST API for a quick-commerce store: catalog, carts, oversell-safe orders and nearest dark-store ETA.",
+  "main": "src/app.js",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0",
+    "supertest": "^7.1.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
