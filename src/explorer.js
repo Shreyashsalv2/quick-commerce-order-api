@@ -74,7 +74,7 @@ module.exports = `<!doctype html>
       <pre id="out">{}</pre>
     </div>
   </div>
-  <footer>Tip: <code>p-sipper</code> has 1 unit in stock. Order it from two carts and the second order gets <code>409 OUT_OF_STOCK</code>.
+  <footer>Tip: <code>p-sipper</code> has 1 unit in stock. Order it once, then add it to a new cart: you get <code>409 OUT_OF_STOCK</code>.
   · <a href="/health">/health</a></footer>
 </main>
 <script>
